@@ -33,6 +33,9 @@ A lightweight C++17 & Raylib spatial pathfinding simulator for Karachi's major r
 ## Build & Run
 
 ```bash
-g++ -std=c++17 -O2 main.cpp -o routing_engine.exe -lraylib -lopengl32 -lgdi32 -lwinmm
-./routing_engine.exe
+(compile)
+C:/raylib/w64devkit/bin/g++.exe -std=c++17 -O2 -I. main.cpp -o main.exe -IC:/raylib/raylib/src -LC:/raylib/raylib/src -lraylib -lopengl32 -lgdi32 -lwinmm
+(run)
+./main.exe
+
 ```
